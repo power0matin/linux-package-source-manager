@@ -1,0 +1,18 @@
+clear && cd /home/mohammad/Desktop/test2/Test/code/app && python3 - <<'EOF'
+p = "config.py"
+s = open(p).read()
+old = '''            for line in f.readlines():
+                key, value = line.split("=")
+                self.data[key] = value
+'''
+new = '''            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                key, value = line.split("=", 1)
+                self.data[key.strip()] = value.strip().strip("\\"'")
+'''
+assert old in s, "block not found"
+open(p, "w").write(s.replace(old, new))
+EOF
+python3 -c "import config; print(config.HOST, config.PORT)"

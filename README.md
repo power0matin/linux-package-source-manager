@@ -25,6 +25,10 @@ Linux Package Source Manager is an Ubuntu-first Linux package source and mirror 
 
 > **Current source version:** `v3.0.12`. The tracked application source lives at `src/linux-package-source-manager.sh`; the published standalone release asset keeps the filename `linux-package-source-manager.sh`. Releases through `v3.0.2` retain the historical `power-apt-boost.sh` asset; internal configuration and backup identifiers remain unchanged. The stable bootstrap is `install.sh`; it downloads and verifies the pinned release.
 
+<p align="center">
+  <a href="https://matinshahabadi.ir/projects/power-apt-boost/"><img src="https://img.shields.io/badge/Portfolio-View%20project-0EA5E9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="View project on Matin Shahabadi's portfolio"></a>
+</p>
+
 ## Quick Start
 
 Open the interactive menu on a new Ubuntu server with one command:
